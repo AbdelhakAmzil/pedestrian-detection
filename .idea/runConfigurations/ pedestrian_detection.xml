@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component name="ProjectRunConfigurationManager">
+
+    <!-- ── Webcam (default) ─────────────────────────────────────────── -->
+    <configuration default="false" name="Run — Webcam" type="PythonConfigurationType"
+                   factoryName="Python">
+        <module name="pedestrian_detection" />
+        <option name="INTERPRETER_OPTIONS" value="" />
+        <option name="PARENT_ENVS" value="true" />
+        <option name="SDK_HOME" value="" />
+        <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+        <option name="IS_MODULE_SDK" value="false" />
+        <option name="ADD_CONTENT_ROOTS" value="true" />
+        <option name="ADD_SOURCE_ROOTS" value="true" />
+        <option name="SCRIPT_NAME" value="$PROJECT_DIR$/main.py" />
+        <option name="PARAMETERS" value="--source 0 --model yolov5s" />
+        <option name="SHOW_COMMAND_LINE" value="false" />
+        <option name="EMULATE_TERMINAL" value="true" />
+        <option name="MODULE_MODE" value="false" />
+        <option name="REDIRECT_INPUT" value="false" />
+        <option name="INPUT_FILE" value="" />
+        <method v="2" />
+    </configuration>
+
+    <!-- ── Image file ───────────────────────────────────────────────── -->
+    <configuration default="false" name="Run — Image" type="PythonConfigurationType"
+                   factoryName="Python">
+        <option name="SCRIPT_NAME" value="$PROJECT_DIR$/main.py" />
+        <option name="PARAMETERS" value="--source assets/test.jpg --model yolov5s --output outputs/result.jpg" />
+        <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+        <option name="EMULATE_TERMINAL" value="true" />
+        <method v="2" />
+    </configuration>
+
+    <!-- ── Video file ───────────────────────────────────────────────── -->
+    <configuration default="false" name="Run — Video" type="PythonConfigurationType"
+                   factoryName="Python">
+        <option name="SCRIPT_NAME" value="$PROJECT_DIR$/main.py" />
+        <option name="PARAMETERS" value="--source assets/test.mp4 --model yolov5s --output outputs/result.mp4" />
+        <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+        <option name="EMULATE_TERMINAL" value="true" />
+        <method v="2" />
+    </configuration>
+
+    <!-- ── Pytest ───────────────────────────────────────────────────── -->
+    <configuration default="false" name="Run — Tests" type="PythonConfigurationType"
+                   factoryName="Python">
+        <option name="SCRIPT_NAME" value="$PROJECT_DIR$/tests/test_tracker.py" />
+        <option name="PARAMETERS" value="" />
+        <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+        <option name="EMULATE_TERMINAL" value="true" />
+        <method v="2" />
+    </configuration>
+
+</component>
